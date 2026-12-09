@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.env
+venv/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+
+
+
+
+
+
